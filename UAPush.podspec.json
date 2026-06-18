@@ -1,6 +1,6 @@
 {
   "name": "UAPush",
-  "version": "15.0.0",
+  "version": "15.0.1",
   "summary": "Offically supported UAPush iOS SDK Pod. ",
   "description": "Offically supported UAPush iOS SDK Pod.  ",
   "homepage": "https://www.urora.cn/",
@@ -16,7 +16,7 @@
   },
   "source": {
     "git": "https://github.com/urora-tech/uapush-sdk.git",
-    "tag": "15.0.0"
+    "tag": "15.0.1"
   },
   "vendored_frameworks": "*.xcframework",
   "frameworks": [
