@@ -2,7 +2,7 @@
  * Copyright (c) 2011 ~ 2017 Shenzhen MT. All rights reserved.
  */
 
-#define MTP_VERSION_NUMBER 15.0.1
+#define MTP_VERSION_NUMBER 15.0.2
 
 #import <Foundation/Foundation.h>
 

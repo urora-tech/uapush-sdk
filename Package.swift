@@ -37,6 +37,6 @@ let package = Package(
                 .linkedFramework("UserNotifications")
             ]
         ),
-        .binaryTarget(name: "UAPush", path: "mtpush-ios-15.0.1.xcframework")
+        .binaryTarget(name: "UAPush", path: "mtpush-ios-15.0.2.xcframework")
     ]
 )
